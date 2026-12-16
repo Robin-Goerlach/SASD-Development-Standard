@@ -16,6 +16,14 @@
 - [ ] Online/offline expectations documented.
 - [ ] Accessibility and localization needs considered.
 
+## Screen Design Philosophy (informative review aid)
+
+- [ ] The [SASD Screen Design Philosophy adoption guidance](../../docs/20-profiles/desktop/README.md#screen-design-philosophy) has been raised before UI design; applicable principles and consulted revision (or unavailability) are noted.
+- [ ] Primary task, orientation, next actions, visible complexity and accessibility have been considered in proportion to project size.
+- [ ] Relevant design questions or observed usability problems are recorded in existing project artifacts for the next suitable development cycle.
+
+These review items are informative; they do not add normative compliance or release-gate requirements.
+
 ## Architecture
 
 - [ ] UI, application logic and infrastructure responsibilities identified.
