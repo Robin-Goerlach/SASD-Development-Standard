@@ -30,6 +30,12 @@ Bestimme nur, was du für die nächsten Entscheidungen brauchst:
 
 Die Regeln stehen im [Project Classification Process](docs/30-processes/PROJECT-CLASSIFICATION.md). Wenn du allein arbeitest, hilft zusätzlich der [Solo Developer Guide](docs/10-core-standard/SOLO-DEVELOPER-GUIDE.md).
 
+### Hinweis für Desktopanwendungen: Screen Design Philosophy
+
+Sobald ein Projekt eine grafische Desktopoberfläche plant, berücksichtige bereits bei der Projektklassifikation und vor dem ersten UI-Entwurf die eigenständige [SASD Screen Design Philosophy – Anwendungshinweis](docs/20-profiles/desktop/README.md#screen-design-philosophy). Das gilt technologieunabhängig, auch für kleine Desktopwerkzeuge und KI-gestützte Projektinitialisierung.
+
+Halte im Projektbrief kurz fest, welche Gestaltungsprinzipien für den ersten Arbeitsablauf relevant sind. Bei wesentlichen UI-Erweiterungen oder erkannten Bedienproblemen greife den Hinweis erneut auf. Ein separates Dokument oder eine vollständige Umsetzung aller Forschungsansätze ist dafür nicht nötig.
+
 ## 3. Repository, Build und Tests reproduzierbar machen
 
 Richte das Projekt so ein, dass ein frischer Checkout nachvollziehbar gebaut und getestet werden kann:

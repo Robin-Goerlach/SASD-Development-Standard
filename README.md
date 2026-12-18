@@ -23,6 +23,8 @@ SASD uses **progressive disclosure**: begin with the smallest useful entry path,
 
 For a compact solo workflow, see the [`Solo Developer Guide`](docs/10-core-standard/SOLO-DEVELOPER-GUIDE.md).
 
+For projects with a graphical desktop UI, also consult the [SASD Screen Design Philosophy adoption guidance](docs/20-profiles/desktop/README.md#screen-design-philosophy) during project initiation and before substantial UI changes.
+
 ### I am adopting SASD in an existing project
 
 Start with the [`Legacy Migration Process`](docs/30-processes/LEGACY-MIGRATION.md). It is designed to preserve working software and introduce SASD proportionally rather than forcing a cosmetic rewrite.
